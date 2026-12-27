@@ -6,7 +6,7 @@
   <meta name="description" content="Alimardon Toshmatov is an Android Developer in Tashkent, Uzbekistan, focused on Kotlin, Jetpack Compose, clean architecture and reliable mobile products.">
   <meta name="theme-color" content="#080b10">
   <meta property="og:title" content="Alimardon Toshmatov — Android Developer">
-  <meta property="og:description" content="Android experience, selected products, technology stack and professional updates.">
+  <meta property="og:description" content="Android experience, selected products and technology stack.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://toshmatov.uz/">
   <link rel="canonical" href="https://toshmatov.uz/">
@@ -233,31 +233,6 @@
     .stack-group li { position: relative; padding: 5px 0 5px 12px; color: var(--muted); font-size: .8rem; line-height: 1.4; }
     .stack-group li::before { content: "/"; position: absolute; left: 0; color: var(--blue); font-family: var(--mono); }
 
-    .updates-layout { display: grid; grid-template-columns: 220px 1fr; gap: 38px; }
-    .filters { display: flex; flex-wrap: wrap; align-content: start; gap: 8px; }
-    .filter {
-      border: 1px solid var(--line-strong);
-      background: transparent;
-      color: var(--muted);
-      padding: 8px 11px;
-      cursor: pointer;
-      font-family: var(--mono);
-      font-size: .68rem;
-    }
-    .filter:hover, .filter.active { border-color: var(--blue); color: white; background: var(--blue-soft); }
-    .updates-list { border-top: 1px solid var(--line); }
-    .update {
-      display: grid;
-      grid-template-columns: 105px 1fr 100px;
-      gap: 22px;
-      padding: 22px 0;
-      border-bottom: 1px solid var(--line);
-    }
-    .update[hidden] { display: none; }
-    .update time, .update-category { color: var(--blue-bright); font-family: var(--mono); font-size: .7rem; text-transform: uppercase; }
-    .update h3 { margin: 0 0 7px; font-size: .94rem; }
-    .update p { margin: 0; color: var(--muted); font-size: .83rem; line-height: 1.55; }
-    .update-category { justify-self: end; }
 
     .contact { padding: 70px 0; background: rgba(37,99,235,.07); }
     .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: end; }
@@ -338,9 +313,6 @@
       .stack-group:nth-child(2n) { border-right: 0; }
       .stack-group:nth-child(3) { border-right: 1px solid var(--line); }
       .stack-group:nth-child(-n+4) { border-bottom: 1px solid var(--line); }
-      .updates-layout { grid-template-columns: 1fr; gap: 22px; }
-      .update { grid-template-columns: 88px 1fr; }
-      .update-category { grid-column: 2; justify-self: start; }
       .contact-grid { grid-template-columns: 1fr; gap: 34px; }
       .contact-copy { padding-left: 20px; }
       .footer-inner { align-items: flex-start; flex-direction: column; }
@@ -376,7 +348,6 @@
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
         <a href="#stack">Stack</a>
-        <a href="#updates">Updates</a>
         <a href="#contact">Contact</a>
         <a class="linkedin-top" href="https://www.linkedin.com/in/alimardon-toshmatov-174042230/" target="_blank" rel="noreferrer">LinkedIn</a>
         <div class="language-switcher" aria-label="Language">
@@ -579,34 +550,12 @@
           <div class="skill-icon"><img src="https://skillicons.dev/icons?i=idea&theme=dark" alt="IntelliJ IDEA icon" loading="lazy"><div><strong>IntelliJ IDEA</strong><span>Multiplatform tools</span></div></div>
         </div>
         <div class="stack-grid">
-          <div class="stack-group"><h3>Language</h3><ul><li>Kotlin</li><li>Java</li><li>Kotlin Multiplatform</li></ul></div>
+          <div class="stack-group"><h3>Language</h3><ul><li>Kotlin</li><li>Java</li></ul></div>
           <div class="stack-group"><h3>UI</h3><ul><li>Jetpack Compose</li><li>Compose Multiplatform</li><li>Android Views</li><li>Epoxy</li><li>Media3</li></ul></div>
           <div class="stack-group"><h3>Architecture</h3><ul><li>Clean Architecture</li><li>MVVM</li><li>MVI</li><li>Modular Architecture</li><li>Shared KMM modules</li></ul></div>
           <div class="stack-group"><h3>Data / Network</h3><ul><li>Ktor Client</li><li>Retrofit</li><li>GraphQL</li><li>Room</li><li>Kotlin Flow</li></ul></div>
           <div class="stack-group"><h3>DI / Tools</h3><ul><li>Koin</li><li>Dagger 2</li><li>KSP</li><li>Ktlint</li><li>Gradle Plugins</li></ul></div>
           <div class="stack-group"><h3>Platform / Services</h3><ul><li>Firebase Crashlytics</li><li>Mapbox</li><li>Cicerone</li><li>Coroutines</li></ul></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="updates">
-      <div class="container">
-        <div class="section-label">Updates / Professional notes</div>
-        <div class="updates-layout">
-          <div class="filters" aria-label="Filter updates">
-            <button class="filter active" type="button" data-filter="all">All</button>
-            <button class="filter" type="button" data-filter="career">Career</button>
-            <button class="filter" type="button" data-filter="project">Projects</button>
-            <button class="filter" type="button" data-filter="tech">Tech</button>
-          </div>
-          <div class="updates-list" aria-live="polite">
-            <article class="update" data-category="career"><time datetime="2025-12">Dec 2025</time><div><h3>Joined “XAVFSIZ SHAHAR” DM as Mobile Developer</h3><p>Started a full-time on-site role focused on Android and Java-based mobile development.</p></div><span class="update-category">Career</span></article>
-            <article class="update" data-category="project"><time datetime="2025-09">Sep 2025</time><div><h3>Continued Android development at YOTO</h3><p>Working part-time on the e-scooter rental and management experience in Tashkent.</p></div><span class="update-category">Project</span></article>
-            <article class="update" data-category="project"><time datetime="2025-08">Aug 2025</time><div><h3>Completed WeDrive taxi app work</h3><p>Contributed payment, login and map features using Kotlin, Ktor, Koin, MVI and Mapbox.</p></div><span class="update-category">Project</span></article>
-            <article class="update" data-category="tech"><time datetime="2025-07">Jul 2025</time><div><h3>Lessons from modular Android architecture</h3><p>Applied modular structure, Compose, Koin and Ktor while building a maintainable car-rental product.</p></div><span class="update-category">Tech</span></article>
-            <article class="update" data-category="tech"><time datetime="2024-09">Sep 2024</time><div><h3>Built at 27-module product scale</h3><p>Completed a messenger chapter involving Clean Architecture, Media3 and Gradle convention plugins.</p></div><span class="update-category">Tech</span></article>
-            <article class="update" data-category="tech"><time datetime="2023-12">Dec 2023</time><div><h3>Improved Android build speed and reliability</h3><p>Paylov work included a KAPT-to-KSP migration, Ktlint adoption and Firebase Crashlytics integration.</p></div><span class="update-category">Tech</span></article>
-          </div>
         </div>
       </div>
     </section>
@@ -634,7 +583,7 @@
     const translations = {
       en: {
         pageTitle: 'Alimardon Toshmatov — Android Developer', menu: 'Menu',
-        nav: ['About', 'Experience', 'Projects', 'Stack', 'Updates', 'Contact'],
+        nav: ['About', 'Experience', 'Projects', 'Stack', 'Contact'],
         hero: ['Android Developer', 'Android Developer', 'I build reliable, scalable and user-friendly Android products with modern architecture, thoughtful UX and maintainable code.', 'Tashkent, Uzbekistan', 'Open to professional connections', 'View experience', 'LinkedIn profile'],
         brief: ['Focus', 'Android products used across mobility, messenger, payment, rental and public-safety domains.', 'Approach', 'Clean architecture, modular systems, Kotlin Multiplatform, Compose Multiplatform and long-term maintainability.', 'Writing clean code is not just about today. It is about the team, the product and the users who will rely on it tomorrow.'],
         impactLabel: 'Impact summary',
@@ -666,21 +615,12 @@
         stackLabel: 'Technology index',
         skillCaptions: ['Primary language','Android development','SDK · Compose','KMM · Shared logic','CMP · Shared UI','Backend · REST API','Networking','API integration','Crashlytics','Build tooling','Version control','Multiplatform tools'],
         stackGroups: ['Language','UI','Architecture','Data / Network','DI / Tools','Platform / Services'],
-        updatesLabel: 'Updates / Professional notes', filters: ['All','Career','Projects','Tech'], updateDates: ['Dec 2025','Sep 2025','Aug 2025','Jul 2025','Sep 2024','Dec 2023'],
-        updates: [
-          ['Joined “XAVFSIZ SHAHAR” DM as Mobile Developer','Started a full-time on-site role focused on Android and Java-based mobile development.','Career'],
-          ['Continued Android development at YOTO','Working part-time on the e-scooter rental and management experience in Tashkent.','Project'],
-          ['Completed WeDrive taxi app work','Contributed payment, login and map features using Kotlin, Ktor, Koin, MVI and Mapbox.','Project'],
-          ['Lessons from modular Android architecture','Applied modular structure, Compose, Koin and Ktor while building a maintainable car-rental product.','Tech'],
-          ['Built at 27-module product scale','Completed a messenger chapter involving Clean Architecture, Media3 and Gradle convention plugins.','Tech'],
-          ['Improved Android build speed and reliability','Paylov work included a KAPT-to-KSP migration, Ktlint adoption and Firebase Crashlytics integration.','Tech']
-        ],
         contact: ['Let’s build something useful together.','Contact','I am open to professional conversations, interesting Android products and opportunities to create real user impact.','Connect on LinkedIn'],
         footer: 'Alimardon Toshmatov. Built with care and clean code.', back: 'Back to top'
       },
       uz: {
         pageTitle: 'Alimardon Toshmatov — Android dasturchi', menu: 'Menyu',
-        nav: ['Men haqimda', 'Tajriba', 'Loyihalar', 'Texnologiyalar', 'Yangiliklar', 'Aloqa'],
+        nav: ['Men haqimda', 'Tajriba', 'Loyihalar', 'Texnologiyalar', 'Aloqa'],
         hero: ['Android dasturchi', 'Android dasturchi', 'Zamonaviy arxitektura, puxta UX va qo‘llab-quvvatlashga qulay kod yordamida ishonchli, kengaytiriladigan Android mahsulotlarini yarataman.', 'Toshkent, O‘zbekiston', 'Professional aloqalar uchun ochiq', 'Tajribani ko‘rish', 'LinkedIn profili'],
         brief: ['Yo‘nalish', 'Mobilitet, messenjer, to‘lov, ijara va jamoat xavfsizligi sohalaridagi Android mahsulotlari.', 'Yondashuv', 'Clean Architecture, modulli tizimlar, Kotlin Multiplatform, Compose Multiplatform va uzoq muddatli qo‘llab-quvvatlash.', 'Toza kod faqat bugun uchun emas. U ertaga mahsulotga tayanadigan jamoa va foydalanuvchilar uchun yoziladi.'],
         impactLabel: 'Asosiy ko‘rsatkichlar',
@@ -712,21 +652,12 @@
         stackLabel: 'Texnologiyalar',
         skillCaptions: ['Asosiy dasturlash tili','Android dasturlash','SDK · Compose','KMM · Umumiy logika','CMP · Umumiy UI','Backend · REST API','Tarmoq','API integratsiyasi','Crashlytics','Build vositalari','Versiyalar boshqaruvi','Multiplatform vositalar'],
         stackGroups: ['Dasturlash tili','UI','Arxitektura','Ma’lumot / Tarmoq','DI / Vositalar','Platforma / Xizmatlar'],
-        updatesLabel: 'Yangiliklar / Professional qaydlar', filters: ['Barchasi','Faoliyat','Loyihalar','Texnologiya'], updateDates: ['Dek 2025','Sen 2025','Avg 2025','Iyul 2025','Sen 2024','Dek 2023'],
-        updates: [
-          ['“XAVFSIZ SHAHAR” DM jamoasiga Mobil dasturchi sifatida qo‘shildim','Android va Java asosidagi mobil dasturlashga qaratilgan to‘liq stavkali ofis ishini boshladim.','Faoliyat'],
-          ['YOTO’da Android ishlab chiqishni davom ettirdim','Toshkentdagi elektrosamokat ijarasi va boshqaruv tajribasi ustida yarim stavkada ishlayapman.','Loyiha'],
-          ['WeDrive taksi ilovasi ishlarini yakunladim','Kotlin, Ktor, Koin, MVI va Mapbox bilan to‘lov, login va xarita funksiyalariga hissa qo‘shdim.','Loyiha'],
-          ['Modulli Android arxitekturasidan olingan tajriba','Qo‘llab-quvvatlashga qulay avtomobil ijarasi mahsulotida modulli tuzilma, Compose, Koin va Ktor ishlatdim.','Texnologiya'],
-          ['27 modulli mahsulot miqyosida ishladim','Clean Architecture, Media3 va Gradle convention pluginlari ishtirok etgan messenjer bosqichini yakunladim.','Texnologiya'],
-          ['Android build tezligi va barqarorligini oshirdim','Paylov’da KAPT’dan KSP’ga o‘tish, Ktlint va Firebase Crashlytics integratsiyasi amalga oshirildi.','Texnologiya']
-        ],
         contact: ['Birgalikda foydali mahsulot yarataylik.','Aloqa','Professional suhbatlar, qiziqarli Android mahsulotlari va haqiqiy foyda yaratadigan imkoniyatlarga ochiqman.','LinkedIn’da bog‘lanish'],
         footer: 'Alimardon Toshmatov. E’tibor va toza kod bilan yaratildi.', back: 'Yuqoriga qaytish'
       },
       ru: {
         pageTitle: 'Алимардон Тошматов — Android-разработчик', menu: 'Меню',
-        nav: ['Обо мне', 'Опыт', 'Проекты', 'Технологии', 'Новости', 'Контакты'],
+        nav: ['Обо мне', 'Опыт', 'Проекты', 'Технологии', 'Контакты'],
         hero: ['Android-разработчик', 'Android-разработчик', 'Создаю надёжные, масштабируемые и удобные Android-продукты с современной архитектурой, продуманным UX и поддерживаемым кодом.', 'Ташкент, Узбекистан', 'Открыт к профессиональному общению', 'Посмотреть опыт', 'Профиль LinkedIn'],
         brief: ['Фокус', 'Android-продукты в сферах мобильности, мессенджеров, платежей, аренды и общественной безопасности.', 'Подход', 'Clean Architecture, модульные системы, Kotlin Multiplatform, Compose Multiplatform и долгосрочная поддерживаемость.', 'Чистый код пишется не только для сегодняшнего дня. Он создаётся для команды, продукта и пользователей, которые будут полагаться на него завтра.'],
         impactLabel: 'Ключевые показатели',
@@ -758,15 +689,6 @@
         stackLabel: 'Технологии',
         skillCaptions: ['Основной язык','Android-разработка','SDK · Compose','KMM · Общая логика','CMP · Общий UI','Backend · REST API','Сеть','Интеграция API','Crashlytics','Инструменты сборки','Контроль версий','Multiplatform-инструменты'],
         stackGroups: ['Языки','UI','Архитектура','Данные / Сеть','DI / Инструменты','Платформа / Сервисы'],
-        updatesLabel: 'Новости / Профессиональные заметки', filters: ['Все','Карьера','Проекты','Технологии'], updateDates: ['Дек 2025','Сен 2025','Авг 2025','Июл 2025','Сен 2024','Дек 2023'],
-        updates: [
-          ['Присоединился к “XAVFSIZ SHAHAR” DM как мобильный разработчик','Начал офисную работу на полной занятости с фокусом на Android- и Java-разработке.','Карьера'],
-          ['Продолжил Android-разработку в YOTO','Работаю над продуктом аренды и управления электросамокатами в Ташкенте.','Проект'],
-          ['Завершил работу над приложением WeDrive','Участвовал в создании оплаты, входа и карт с Kotlin, Ktor, Koin, MVI и Mapbox.','Проект'],
-          ['Опыт модульной Android-архитектуры','Применил модульную структуру, Compose, Koin и Ktor в поддерживаемом продукте аренды автомобилей.','Технологии'],
-          ['Работа в масштабе 27 модулей','Завершил этап мессенджера с Clean Architecture, Media3 и Gradle convention plugins.','Технологии'],
-          ['Улучшил скорость сборки и стабильность Android','Работа над Paylov включала миграцию с KAPT на KSP, внедрение Ktlint и Firebase Crashlytics.','Технологии']
-        ],
         contact: ['Давайте вместе создадим полезный продукт.','Контакты','Открыт к профессиональному общению, интересным Android-продуктам и возможностям создавать реальную ценность.','Связаться в LinkedIn'],
         footer: 'Алимардон Тошматов. Создано с вниманием и чистым кодом.', back: 'Наверх'
       }
@@ -824,16 +746,6 @@
       stack.querySelectorAll('.skill-icon span').forEach((item, index) => { item.textContent = t.skillCaptions[index]; });
       stack.querySelectorAll('.stack-group h3').forEach((item, index) => { item.textContent = t.stackGroups[index]; });
 
-      const updatesSection = document.querySelector('#updates');
-      updatesSection.querySelector('.section-label').textContent = t.updatesLabel;
-      updatesSection.querySelectorAll('.filter').forEach((item, index) => { item.textContent = t.filters[index]; });
-      updatesSection.querySelectorAll('.update').forEach((item, index) => {
-        item.querySelector('time').textContent = t.updateDates[index];
-        item.querySelector('h3').textContent = t.updates[index][0];
-        item.querySelector('p').textContent = t.updates[index][1];
-        item.querySelector('.update-category').textContent = t.updates[index][2];
-      });
-
       const contact = document.querySelector('#contact');
       contact.querySelector('h2').textContent = t.contact[0];
       contact.querySelector('.eyebrow').textContent = t.contact[1];
@@ -873,17 +785,6 @@
       });
     }, { rootMargin: '-35% 0px -55% 0px' });
     sections.forEach((section) => observer.observe(section));
-
-    const filters = document.querySelectorAll('.filter');
-    const updates = document.querySelectorAll('.update');
-    filters.forEach((filter) => {
-      filter.addEventListener('click', () => {
-        filters.forEach((item) => item.classList.remove('active'));
-        filter.classList.add('active');
-        const selected = filter.dataset.filter;
-        updates.forEach((update) => { update.hidden = selected !== 'all' && update.dataset.category !== selected; });
-      });
-    });
 
     document.querySelectorAll('.language-button').forEach((button) => {
       button.addEventListener('click', () => {
