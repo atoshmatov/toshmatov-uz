@@ -1,0 +1,13 @@
+<svg width="48" height="48" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="256" height="256" rx="60" fill="#242938"/>
+<path d="M172 172H38V38H172L105 105L172 172Z" fill="url(#g)"/>
+<rect x="120" y="164" width="104" height="60" rx="16" fill="#FFC22E"/>
+<text x="172" y="205" text-anchor="middle" font-family="ui-monospace, Menlo, Consolas, monospace" font-size="38" font-weight="700" fill="#0F3D2E">CMP</text>
+<defs>
+<linearGradient id="g" x1="172" y1="38" x2="38" y2="172" gradientUnits="userSpaceOnUse">
+<stop offset="0.0034" stop-color="#E44857"/>
+<stop offset="0.4689" stop-color="#C711E1"/>
+<stop offset="1" stop-color="#7F52FF"/>
+</linearGradient>
+</defs>
+</svg>

@@ -4,41 +4,59 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Qarz Daftar — Offline debt tracker</title>
-  <meta name="description" content="Qarz Daftar: Qarz Daftar is an offline debt-tracking app. Debts, payments, notes and settings are stored only on your device.">
-  <meta name="theme-color" content="#080b10">
+  <meta name="description" content="Qarz Daftar is an offline debt-tracking app. Debts, payments, notes and settings are stored only on your device.">
+  <meta name="theme-color" content="#f6f3ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#13120f" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://toshmatov.uz/qarz-daftar/">
+  <meta property="og:image" content="https://toshmatov.uz/og-image.jpg">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Alimardon Toshmatov">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://toshmatov.uz/og-image.jpg">
   <link rel="canonical" href="https://toshmatov.uz/qarz-daftar/">
   <link rel="icon" type="image/png" href="/qarz-daftar/icon.png">
+  <script>try{var t=localStorage.getItem('site-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
   <link rel="stylesheet" href="/app.css">
 </head>
 <body>
   <header class="site-header">
     <nav class="container nav" aria-label="Primary navigation">
-      <a class="brand" href="/" aria-label="Alimardon Toshmatov home"><span class="brand-code">&lt;/&gt;</span><span class="brand-name">AT</span></a>
-      <a class="back" href="/">← Portfolio</a>
+      <a class="brand" href="/" aria-label="Alimardon Toshmatov, home"><svg class="mark" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#0f3d2e"/><rect x="126" y="126" width="122" height="122" rx="30" fill="#ffc22e"/><rect x="264" y="126" width="122" height="122" rx="30" fill="#f3f7ee"/><rect x="126" y="264" width="122" height="122" rx="30" fill="#bfe8d0"/><circle cx="325" cy="325" r="61" fill="#ffc22e"/></svg><span class="brand-name">Alimardon Toshmatov</span></a>
+      <div class="nav-tools">
+        <div class="language-switcher" role="group" aria-label="Language">
+          <button class="language-button active" type="button" data-language="en" aria-pressed="true" lang="en">EN</button>
+          <button class="language-button" type="button" data-language="uz" aria-pressed="false" lang="uz">UZ</button>
+          <button class="language-button" type="button" data-language="ru" aria-pressed="false" lang="ru">RU</button>
+        </div>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme"><svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg><svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg></button>
+        <a class="back" href="/#projects"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg><span data-i18n="back">Portfolio</span></a>
+      </div>
     </nav>
   </header>
-  <main>
+  <main class="app-main">
     <div class="container">
       <div class="app-head">
-        <img src="/qarz-daftar/icon.png" alt="Qarz Daftar icon" width="96" height="96">
-        <div><div class="eyebrow">Offline debt tracker</div><h1>Qarz Daftar</h1></div>
+        <img src="/qarz-daftar/icon.png" alt="" width="96" height="96">
+        <div><p class="app-kicker" data-i18n="kicker">Offline debt tracker</p><h1>Qarz Daftar</h1></div>
       </div>
-      <p class="lead">Qarz Daftar is an offline debt-tracking app. Debts, payments, notes and settings are stored only on your device.</p>
-      <ul>
-        <li>Debts and partial payment history</li>
-        <li>UZS, USD, EUR and RUB</li>
-        <li>Optional PIN lock</li>
-        <li>No account, no ads, no analytics</li>
+      <p class="lead" data-i18n="lead">Qarz Daftar is an offline debt-tracking app. Debts, payments, notes and settings are stored only on your device.</p>
+      <ul class="features">
+        <li data-i18n="f0">Debts and partial payment history</li>
+        <li data-i18n="f1">UZS, USD, EUR and RUB</li>
+        <li data-i18n="f2">Optional PIN lock</li>
+        <li data-i18n="f3">No account, no ads, no analytics</li>
       </ul>
       <div class="actions">
-        <span class="button soon">Coming soon · Tez orada</span>
-        <a class="button" href="/qarz-daftar/privacy/">Privacy policy</a>
+        <span class="button soon" data-i18n="soon">Coming soon</span>
+        <a class="button" href="/qarz-daftar/privacy/" data-i18n="privacy">Privacy policy</a>
       </div>
-      <dl>
-        <dt>Contact</dt><dd><a href="mailto:a.toshmatov.dev@gmail.com">a.toshmatov.dev@gmail.com</a></dd>
-      </dl>
+      <p class="contact-line"><span data-i18n="contact">Questions or feedback:</span> <a href="mailto:a.toshmatov.dev@gmail.com">a.toshmatov.dev@gmail.com</a></p>
     </div>
   </main>
-  <footer class="footer"><div class="container">© Alimardon Toshmatov</div></footer>
+  <footer class="footer"><div class="container footer-inner"><span>© Alimardon Toshmatov</span><a href="/">toshmatov.uz</a></div></footer>
+  <script type="application/json" id="i18n">{"en": {"back": "Portfolio", "play": "Open in Google Play", "privacy": "Privacy policy", "soon": "Coming soon", "contact": "Questions or feedback:", "contactGeneral": "General contact:", "feedback": "App feedback:", "languageLabel": "Language", "title": "Qarz Daftar — Offline debt tracker", "kicker": "Offline debt tracker", "lead": "Qarz Daftar is an offline debt-tracking app. Debts, payments, notes and settings are stored only on your device.", "f0": "Debts and partial payment history", "f1": "UZS, USD, EUR and RUB", "f2": "Optional PIN lock", "f3": "No account, no ads, no analytics"}, "uz": {"back": "Portfolio", "play": "Google Playʼda ochish", "privacy": "Maxfiylik siyosati", "soon": "Tez orada", "contact": "Savol yoki taklif uchun:", "contactGeneral": "Umumiy aloqa:", "feedback": "Ilova boʻyicha fikr-mulohaza:", "languageLabel": "Til", "title": "Qarz Daftar — Oflayn qarz daftari", "kicker": "Oflayn qarz daftari", "lead": "Qarz Daftar — qarzlarni oflayn hisobga olish ilovasi. Qarzlar, toʻlovlar, izohlar va sozlamalar faqat qurilmangizda saqlanadi.", "f0": "Qarzlar va qisman toʻlovlar tarixi", "f1": "UZS, USD, EUR va RUB", "f2": "Ixtiyoriy PIN-kod bilan himoya", "f3": "Akkaunt, reklama va analitika yoʻq"}, "ru": {"back": "Портфолио", "play": "Открыть в Google Play", "privacy": "Политика конфиденциальности", "soon": "Скоро", "contact": "Вопросы и отзывы:", "contactGeneral": "Общие вопросы:", "feedback": "Отзывы о приложении:", "languageLabel": "Язык", "title": "Qarz Daftar — Офлайн-учёт долгов", "kicker": "Офлайн-учёт долгов", "lead": "Qarz Daftar — офлайн-приложение для учёта долгов. Долги, платежи, заметки и настройки хранятся только на вашем устройстве.", "f0": "Долги и история частичных платежей", "f1": "UZS, USD, EUR и RUB", "f2": "Защита PIN-кодом по желанию", "f3": "Без аккаунта, рекламы и аналитики"}}</script>
+  <script src="/site.js" defer></script>
 </body>
 </html>
